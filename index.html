@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopSmart</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header><strong>ShopSmart</strong><span>Cart: <b id="cart-count">0</b> items</span></header>
+  <main>
+    <section class="hero"><small>ONLINE STORE</small><h1>Find your next favourite</h1><p>Browse products, manage your cart and place an order.</p></section>
+    <section class="toolbar">
+      <input id="search-input" type="search" placeholder="Search products...">
+      <select id="category-filter"><option value="all">All categories</option><option value="electronics">Electronics</option><option value="fashion">Fashion</option><option value="home">Home</option></select>
+      <select id="sort-select"><option value="default">Sort by</option><option value="low-high">Price: Low to High</option><option value="high-low">Price: High to Low</option></select>
+    </section>
+    <div class="layout">
+      <section><div class="heading"><h2>Products</h2><span id="product-count"></span></div><div id="product-list" class="products"></div></section>
+      <aside><div class="heading"><h2>Your Cart</h2><button id="clear-cart" class="clear">Clear</button></div>
+        <div id="cart-items"></div><div class="total"><span>Subtotal</span><strong id="cart-subtotal">₹0</strong></div>
+        <button id="checkout-button" class="checkout">Checkout</button><p id="cart-message" aria-live="polite"></p>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
